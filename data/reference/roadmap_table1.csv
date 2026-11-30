@@ -1,0 +1,15 @@
+technology,category,gw_2024,cpap_2030_low,cpap_2030_high,fes_2030_ht,fes_2050_ht
+Industrial and commercial,CLF,0.8,,,1.7,3.9
+Residential appliances,CLF,0.3,,,3.0,6.3
+Smart charging,CLF,0.2,,,2.7,10.1
+V2G,CLF,0.0,,,1.2,40.6
+Hybrid heat pumps,CLF,0.0,,,0.0,0.2
+Thermal storage,CLF,0.1,,,0.9,7.2
+District heating,CLF,0.1,,,0.8,6.2
+Total CLF,CLF_total,1.6,10,12,10.3,74.6
+Storage heaters,excluded,6.9,,,5.3,7.0
+Batteries,storage,6.8,23,27,23.2,39.3
+Interconnectors,interconnection,9.8,12,14,11.7,21.8
+LDES,long_duration,2.8,4,6,5.3,16.5
+Low carbon dispatchable power,long_duration,4.3,2,7,4.7,51.8
+Total,total,25.2,51,66,55.2,204.0

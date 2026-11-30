@@ -1,4 +1,4 @@
-# CLAUDE.md
+wher# CLAUDE.md
 
 ## This is a learning project
 
@@ -46,7 +46,7 @@ tests/               pytest tests
 
 ## Current stage: Stage 1: Exploring the REPD CSV
 
-We're exploring the Renewable Energy Planning Database (REPD) extract in `data/raw/repd/`. The current file is `REPD_Publication_Q3_2026 (2).csv`. The name contains spaces and parentheses, so quote it in the shell.
+We're exploring the Renewable Energy Planning Database (REPD) extract in `data/raw/repd/`. The current file is `REPD_Publication_Q3_2026.csv`. The name contains spaces and parentheses, so quote it in the shell.
 
 Focus for this stage:
 - Load the CSV and understand its structure: columns, dtypes, row count, encoding/header quirks.

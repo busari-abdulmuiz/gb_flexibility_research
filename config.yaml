@@ -13,7 +13,7 @@ files:
 repd:
   # Single stage extracts used in Stage 1 
   extract: 2026-Q3
-  file: REPD_data.csv
+  file: REPD_Publication_Q3_2026.csv
   
 
 project:
